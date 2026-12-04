@@ -8,18 +8,18 @@
     "start": "gulp"
   },
   "devDependencies": {
-    "@babel/core": "^7.9.0",
-    "@babel/preset-env": "^7.9.0",
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
     "a11y-dialog": "^5.3.1",
     "a11y-toggle": "^2.1.0",
     "autoprefixer": "^9.7.5",
-    "browser-sync": "^2.26.7",
+    "browser-sync": "^3.0.4",
     "css-mqpacker": "^7.0.0",
     "cssnano": "^4.1.10",
     "easydropdown": "^4.2.0",
     "gulp": "^4.0.2",
     "gulp-autoprefixer": "^7.0.1",
-    "gulp-babel": "^8.0.0",
+    "gulp-babel": "^8.1.0",
     "gulp-clean-css": "^4.3.0",
     "gulp-concat": "^2.6.1",
     "gulp-notify": "^3.2.0",
@@ -40,14 +40,14 @@
     "svgxuse": "^1.2.6",
     "uswds": "^2.6.0",
     "uswds-gulp": "github:uswds/uswds-gulp",
-    "webpack-stream": "^5.2.1"
+    "webpack-stream": "^7.0.0"
   },
   "dependencies": {
     "dialog-polyfill": "^0.5.0",
-    "jquery": "^3.4.1",
+    "jquery": "^4.0.0",
     "slick-carousel": "^1.8.1",
     "slicknav": "^1.0.8",
-    "underscore": "^1.9.2"
+    "underscore": "^1.13.8"
   },
   "prettier": {
     "printWidth": 100,
